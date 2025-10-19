@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movie Hub - Find Your Favorite Movies</title>
+
+   
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+   
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1 class="app-title"><i class="fas fa-clapperboard"></i> Movie Hub</h1>
+            <form id="search-form" class="search-box">
+                <input type="text" id="search-input" placeholder="Search for any movie..." autocomplete="off">
+                <button type="submit" aria-label="Search"><i class="fa fa-search"></i></button>
+            </form>
+        </header>
+
+        <main>
+            <h2 id="results-header" class="results-header">Showing Results</h2>
+            <div id="movie-grid">
+              </div>
+            <div id="status-message" class="status-message"></div>
+        
+    </div>
+
+    <div id="movie-details-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close" id="modal-close-btn">&times;</span>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+
+    <script src="script.js">
+    </script>
+</body>
+</html>
+
